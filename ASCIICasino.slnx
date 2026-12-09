@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ASCIICasino/ASCIICasino.vcxproj" />
+  <Project Path="ASCIICasino/ASCIICasino.vcxproj" Id="d384b806-12ae-4d37-9408-f23f501caa39" />
 </Solution>

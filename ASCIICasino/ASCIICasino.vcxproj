@@ -139,10 +139,18 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Blackjack.cpp" />
+    <ClCompile Include="Dice.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Roulette.cpp" />
+    <ClCompile Include="SaveManager.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Blackjack.h" />
+    <ClInclude Include="Dice.h" />
     <ClInclude Include="Player.h" />
+    <ClInclude Include="Roulette.h" />
+    <ClInclude Include="SaveManager.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

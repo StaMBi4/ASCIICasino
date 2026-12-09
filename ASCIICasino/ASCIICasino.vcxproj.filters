@@ -2,15 +2,42 @@
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="SaveManager.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Blackjack.cpp">
+      <Filter>Games</Filter>
+    </ClCompile>
+    <ClCompile Include="Roulette.cpp">
+      <Filter>Games</Filter>
+    </ClCompile>
+    <ClCompile Include="Dice.cpp">
+      <Filter>Games</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Core">
       <UniqueIdentifier>{eeb59613-49c4-40bd-898a-887b58894d2b}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Games">
+      <UniqueIdentifier>{5eaea0e5-8a6e-4cd8-9d19-215d874eac3f}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Player.h">
       <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="SaveManager.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Blackjack.h">
+      <Filter>Games</Filter>
+    </ClInclude>
+    <ClInclude Include="Roulette.h">
+      <Filter>Games</Filter>
+    </ClInclude>
+    <ClInclude Include="Dice.h">
+      <Filter>Games</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
