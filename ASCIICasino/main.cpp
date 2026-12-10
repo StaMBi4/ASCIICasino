@@ -7,6 +7,7 @@
 #include "Roulette.h"
 #include "Dice.h"
 #include "Blackjack.h"
+#include "CoinFlip.h"
 
 using namespace std;
 
@@ -30,10 +31,10 @@ int main()
     cout << "Всего сыграно игр: " << player.gamesPlayed << endl;
 
     int choicer = 0;
-    while (choicer != 4)
+    while (choicer != 5)
     {
         // Создал для тестирования мини-игр, попробую сделать подругому ещё;
-        cout << "1 - Roulette, 2 - Dice, 3 - Blackjack, 4 - QUIT" << endl;
+        cout << "1 - Roulette, 2 - Dice, 3 - Blackjack, 4 - Coin Flip, 5 - QUIT" << endl;
         cin >> choicer;
 
         switch (choicer)
@@ -54,6 +55,11 @@ int main()
                 break;
             }
             case 4:
+            {
+                playCoinFlip(player);
+                break;
+            }
+            case 5:
             {
                 break;
             }
