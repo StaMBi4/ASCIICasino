@@ -1,3 +1,45 @@
+body
+{
+    background-image: url(img/CasinoWEB1.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.flexcontainer
+{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.mainContainer
+{
+    float: left;
+
+    width: 500px;
+
+    border: 3px solid #1A1C1E;
+    padding: 24px;
+
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+.about_the_project
+{
+    float: right;
+
+    width: 500px;
+    height: 1000px;
+    border: 3px solid #1A1C1E;
+    padding: 24px;
+
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+
 table, tr, td
 {
     border: 1px solid black;
