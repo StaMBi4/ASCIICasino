@@ -25,18 +25,21 @@ int main()
         getline(cin, player.name);
     }
 
+    cout << "Добро пожаловать в казино!" << endl;
+    system("pause");
+    system("cls");
+
     // Выводим данные игрока
-    cout << "Имя игрока: " << player.name << endl;
-    cout << "Баланс: " << player.balance << endl;
-    cout << "Всего сыграно игр: " << player.gamesPlayed << endl;
+    
 
     int choicer = 0;
-    while (choicer != 5)
+    while (choicer != 6)
     {
-        // Создал для тестирования мини-игр, попробую сделать подругому ещё;
-        cout << "1 - Roulette, 2 - Dice, 3 - Blackjack, 4 - Coin Flip, 5 - QUIT" << endl;
+        cout << "Меню казино:\n";
+        cout << " 1 - Рулетка\n 2 - Кости\n 3 - Блэкджек\n 4 - Орёл или решка\n\n5 - Статистика\n6 - Выход из игры" << endl;
         cin >> choicer;
 
+        system("cls");
         switch (choicer)
         {
             case 1:
@@ -61,11 +64,20 @@ int main()
             }
             case 5:
             {
+                cout << "Имя игрока: " << player.name << endl;
+                cout << "Баланс: " << player.balance << endl;
+                cout << "Всего сыграно игр: " << player.gamesPlayed << endl;
+                system("pause");
+                break;
+            }
+            case 6:
+            {
                 break;
             }
         }
         system("cls");
     }
+    cout << "Спасибо, за посещения нашего замечательного честного казино(казино всегда в плюсе)." << endl;
 
     // Сохраняем данные игрока в файл
     SaveManager::savePlayerData(saveFile, player);
