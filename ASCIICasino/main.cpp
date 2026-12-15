@@ -8,6 +8,7 @@
 #include "Dice.h"
 #include "Blackjack.h"
 #include "CoinFlip.h"
+#include "HorseRacing.h"
 
 using namespace std;
 
@@ -33,10 +34,10 @@ int main()
     
 
     int choicer = 0;
-    while (choicer != 6)
+    while (choicer != 7)
     {
         cout << "Меню казино:\n";
-        cout << " 1 - Рулетка\n 2 - Кости\n 3 - Блэкджек\n 4 - Орёл или решка\n\n5 - Статистика\n6 - Выход из игры" << endl;
+        cout << " 1 - Рулетка\n 2 - Кости\n 3 - Блэкджек\n 4 - Орёл или решка\n 5 - Скачки\n\n6 - Статистика\n7 - Выход из игры" << endl;
         cin >> choicer;
 
         system("cls");
@@ -64,13 +65,18 @@ int main()
             }
             case 5:
             {
+				playHorseRacing(player);
+                break;
+            }
+            case 6:
+            {
                 cout << "Имя игрока: " << player.name << endl;
                 cout << "Баланс: " << player.balance << endl;
                 cout << "Всего сыграно игр: " << player.gamesPlayed << endl;
                 system("pause");
                 break;
             }
-            case 6:
+            case 7:
             {
                 break;
             }

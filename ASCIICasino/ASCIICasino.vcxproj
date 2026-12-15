@@ -142,6 +142,7 @@
     <ClCompile Include="Blackjack.cpp" />
     <ClCompile Include="CoinFlip.cpp" />
     <ClCompile Include="Dice.cpp" />
+    <ClCompile Include="HorseRacing.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Roulette.cpp" />
     <ClCompile Include="SaveManager.cpp" />
@@ -150,6 +151,7 @@
     <ClInclude Include="Blackjack.h" />
     <ClInclude Include="CoinFlip.h" />
     <ClInclude Include="Dice.h" />
+    <ClInclude Include="HorseRacing.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="Roulette.h" />
     <ClInclude Include="SaveManager.h" />

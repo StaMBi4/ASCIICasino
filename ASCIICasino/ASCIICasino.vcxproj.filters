@@ -17,6 +17,9 @@
     <ClCompile Include="CoinFlip.cpp">
       <Filter>Games</Filter>
     </ClCompile>
+    <ClCompile Include="HorseRacing.cpp">
+      <Filter>Games</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Core">
@@ -43,6 +46,9 @@
       <Filter>Games</Filter>
     </ClInclude>
     <ClInclude Include="CoinFlip.h">
+      <Filter>Games</Filter>
+    </ClInclude>
+    <ClInclude Include="HorseRacing.h">
       <Filter>Games</Filter>
     </ClInclude>
   </ItemGroup>
