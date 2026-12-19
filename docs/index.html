@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASCIICasino — казино в консольном приложении</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1>ASCIICasino</h1>
+        <p class="lead">Совместный проект на тему «Казино в консольном приложении»</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>О проекте</h2>
+            <p>
+                ASCIICasino — консольная игра «Казино» на C++. Игрок выбирает одну из пяти мини-игр и ставит
+                игровые фишки. Имя, баланс и число сыгранных игр сохраняются в файл и подгружаются
+                при следующем запуске.
+            </p>
+        </section>
+
+        <section>
+            <h2>Спринт</h2>
+            <p><strong>Начало работы (спринта):</strong> 05.12.2026</p>
+            <p><strong>Конец работы (спринта):</strong> 19.12.2026</p>
+            <p><strong>Результат:</strong> Release 1 — меню, сохранение прогресса и пять мини-игр.</p>
+        </section>
+
+        <section>
+            <h2>Команда</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Член команды</th>
+                            <th scope="col">Роль</th>
+                            <th scope="col">Работа</th>
+                            <th scope="col">Оценка вклада</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Анищик Артём</td>
+                            <td>Главный разработчик, scrum master</td>
+                            <td>Core + 3 Games</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>Канавалов Алексей</td>
+                            <td>Разработчик</td>
+                            <td>Roulette</td>
+                            <td>8</td>
+                        </tr>
+                        <tr>
+                            <td>Паукшта Никита</td>
+                            <td>Тестировщик и документалист</td>
+                            <td>Документация и тестирование</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td>Самсонов Александр</td>
+                            <td>Разработчик</td>
+                            <td>Blackjack</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td>Кривицкий Матвей</td>
+                            <td>Тестировщик и документалист</td>
+                            <td>Документация и тестирование</td>
+                            <td>9</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Мини-игры</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Игра</th>
+                            <th scope="col">Как играть</th>
+                            <th scope="col">Выплата</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Рулетка</td>
+                            <td>Европейская рулетка (числа 0–36): ставка на цвет, числа, чёт/нечёт или дюжину</td>
+                            <td>Цвет и чёт/нечёт — 1:1, дюжина — 2:1, число — 35:1</td>
+                        </tr>
+                        <tr>
+                            <td>Кости</td>
+                            <td>Ставка на цвет кости (красная или синяя); побеждает кость с большим значением</td>
+                            <td>1:1, при ничьей ставка возвращается</td>
+                        </tr>
+                        <tr>
+                            <td>Блэкджек</td>
+                            <td>Набрать больше очков, чем у диллера, не превысив 21</td>
+                            <td>1:1, перебор и ничья — проигрыш</td>
+                        </tr>
+                        <tr>
+                            <td>Орёл или решка</td>
+                            <td>Угадать сторону монеты</td>
+                            <td>1:1</td>
+                        </tr>
+                        <tr>
+                            <td>Скачки</td>
+                            <td>Ставка на одну из четырёх лошадей, заезд с ASCII-анимацией</td>
+                            <td>Победа лошади — утроенная ставка</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>Как запустить</h2>
+            <ol>
+                <li>Склонировать репозиторий: <code>git clone https://github.com/StaMBi4/ASCIICasino.git</code></li>
+                <li>Открыть файл <code>ASCIICasino.slnx</code> в Visual Studio.</li>
+                <li>Собрать проект и запустить (<code>Ctrl+F5</code>). Игра рассчитана на Windows.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Ссылки</h2>
+            <ul>
+                <li><a href="https://github.com/StaMBi4/ASCIICasino">Репозиторий проекта на GitHub</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>ASCIICasino &middot; учебный проект, 2026</p>
+    </footer>
+</body>
+
+</html>
